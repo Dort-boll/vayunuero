@@ -1,0 +1,8 @@
+{
+  "name": "VAYU AGI Neuroscience",
+  "description": "A hyper-advanced, frontend-only AGI platform for neuroscience research, powered by Puter.js.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
