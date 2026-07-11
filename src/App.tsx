@@ -8,10 +8,12 @@ import { AGILoop } from './components/AGILoop';
 import { NeuralBackground } from './components/NeuralBackground';
 import { Brain, Sparkles, Zap, ShieldCheck, User } from 'lucide-react';
 import { puter } from './lib/puter';
+import { IntroPage } from './components/IntroPage';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
   const [isInitialized, setIsInitialized] = useState(false);
+  const [hasEntered, setHasEntered] = useState(false);
 
   useEffect(() => {
     const checkPuter = setInterval(() => {
@@ -59,6 +61,10 @@ export default function App() {
         </div>
       </div>
     );
+  }
+
+  if (!hasEntered) {
+    return <IntroPage onEnter={() => setHasEntered(true)} />;
   }
 
   return (
